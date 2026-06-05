@@ -1,0 +1,12 @@
+invoice_id,invoice_date,supplier_country,customer_country,currency,net_amount,vat_amount,vat_rate,tax_code,invoice_type,customer_vat_id,supplier_vat_id,description,flags,flag_explanations,control_ids
+INV-1001,2026-05-01,NL,NL,EUR,1000,210,21,DOMESTIC_STD,invoice,NL123456789B01,NL987654321B01,local consulting services,duplicate_invoice_id,invoice id appears more than once in the dataset,CTRL-001
+INV-1011,2026-05-11,NL,NL,EUR,1000,100,21,DOMESTIC_STD,invoice,NL123456789B01,NL987654321B01,vat mismatch example,vat_amount_mismatch,vat amount does not match net amount multiplied by vat rate,CTRL-002
+INV-1012,2027-02-01,NL,NL,EUR,700,147,21,DOMESTIC_STD,invoice,NL123456789B01,,missing supplier vat id,missing_supplier_vat_id;future_invoice_date,supplier vat id is missing | invoice date is in the future,CTRL-003;CTRL-006
+INV-1013,2026-05-13,NL,NL,EUR,900,189,21,DOMESTIC_STD,invoice,,NL123123123B01,missing customer vat id,missing_customer_vat_id,customer vat id is missing,CTRL-004
+INV-1014,2026-05-14,NL,DE,EUR,1100,0,0,WEIRD_CODE,invoice,,NL123123123B01,unknown tax code,missing_customer_vat_id;unknown_tax_code,customer vat id is missing | tax code is not in the approved list,CTRL-004;CTRL-005
+INV-1015,2026-05-15,NL,NL,EUR,-500,-105,21,DOMESTIC_STD,invoice,NL101010101B01,NL202020202B01,negative without credit note,negative_amount_without_credit_note,negative amount found but invoice type is not credit note,CTRL-008
+INV-1001,2026-05-16,NL,NL,EUR,400,84,21,DOMESTIC_STD,invoice,NL303030303B01,NL404040404B01,duplicate invoice id,duplicate_invoice_id,invoice id appears more than once in the dataset,CTRL-001
+INV-1017,2027-01-15,NL,NL,EUR,600,126,21,DOMESTIC_STD,invoice,NL505050505B01,NL606060606B01,future invoice date,future_invoice_date,invoice date is in the future,CTRL-006
+INV-1018,2026-05-18,NL,NL,EUR,750,0,0,DOMESTIC_STD,invoice,NL707070707B01,NL808080808B01,domestic zero vat,domestic_zero_vat_suspicious,domestic invoice has zero vat under domestic standard code,CTRL-007
+INV-1019,2026-05-19,NL,NL,EUR,1000,350,40,DOMESTIC_STD,invoice,NL909090909B01,NL010101010B01,unusually high vat rate,vat_amount_mismatch;unusually_high_vat_rate,vat amount does not match net amount multiplied by vat rate | vat rate is unusually high,CTRL-002;CTRL-009
+,2026-05-20,NL,NL,EUR,300,63,21,DOMESTIC_STD,invoice,NL111222333B01,NL444555666B01,missing invoice id,missing_invoice_id,invoice is missing an invoice id,CTRL-010

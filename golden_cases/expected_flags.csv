@@ -1,0 +1,11 @@
+invoice_id,expected_flags
+INV-1011,vat_amount_mismatch
+INV-1012,missing_supplier_vat_id;future_invoice_date
+INV-1013,missing_customer_vat_id
+INV-1014,missing_customer_vat_id;unknown_tax_code
+INV-1015,negative_amount_without_credit_note
+INV-1001,duplicate_invoice_id
+INV-1017,future_invoice_date
+INV-1018,domestic_zero_vat_suspicious
+INV-1019,vat_amount_mismatch;unusually_high_vat_rate
+,missing_invoice_id
