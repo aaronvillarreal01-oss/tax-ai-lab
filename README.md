@@ -1,4 +1,4 @@
-# tax ai lab – invoice anomaly detection and review workflow
+# Task001-invoice-tax-control-cockpit – invoice anomaly detection and review workflow
 
 ## problem
 tax teams often review invoice issues manually, mixing tax logic errors, master data gaps, and document control issues in the same process. this slows review and makes prioritization harder.
